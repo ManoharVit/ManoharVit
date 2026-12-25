@@ -1,6 +1,4 @@
-# Giri Manohar Vemula
-
-**Python Developer · Backend & Data Engineering · Hyderabad**
+[![Giri Manohar Vemula](assets/profile-banner.svg)](https://manoharvit.github.io/Manohar.github.io/)
 
 I build payment fraud screening services at Reached Technologies using FastAPI and PostgreSQL. Previously, I worked as a data science intern at Massachusetts General Hospital.
 
