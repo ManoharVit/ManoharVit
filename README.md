@@ -44,15 +44,15 @@ I built a data pipeline to clean and model New York City's yellow and green taxi
 
 [Source code](https://github.com/ManoharVit/Taxi-Revenue-and-Surge-Analytics) · [Trip data](https://github.com/ManoharVit/Taxi-Revenue-and-Surge-Analytics/blob/main/outputs/csv_exports/fct_daily_stats.csv)
 
-### [DigitLab](https://github.com/ManoharVit/Digit_Lab)
+### [Stock-CloseCast](https://github.com/ManoharVit/Stock-CloseCast)
 
-I wanted to reduce the size of a handwritten digit recogniser without sacrificing accuracy.<br>
-I converted a TensorFlow model from FP32 to INT8 and evaluated it on 10,000 handwritten digits.<br>
-**Shrank the model by 71% while keeping 99.3% accuracy on MNIST.**
+Stock price forecasting requires combining market data with economic indicators.<br>
+We built an automated pipeline for data ingestion, feature engineering, model training and deployment.<br>
+**Integrated model monitoring and data drift detection with Google Cloud Vertex AI.**
 
-`Python` `TensorFlow` `Quantization`
+`Python` `Airflow` `Vertex AI` `XGBoost` `GitHub Actions`
 
-[Source code](https://github.com/ManoharVit/Digit_Lab) · [Test results](https://github.com/ManoharVit/Digit_Lab/blob/f74f0d749bfdbf625b536681e59627050b4500e3/reports/lightweight/results.md)
+[Source code](https://github.com/ManoharVit/Stock-CloseCast) · [Prediction dashboard](https://github.com/ManoharVit/Stock-CloseCast/blob/main/assets/UI_Dashboard_predict.png)
 
 <details>
 <summary><strong>More tools I've built</strong></summary>
