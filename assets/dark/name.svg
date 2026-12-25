@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="270" viewBox="0 0 240 270" preserveAspectRatio="xMinYMin meet" role="img" aria-labelledby="title">
+<title id="title">Giri Manohar Vemula. Python developer in Hyderabad, India. Backend systems and data engineering.</title>
+<style>
+/* At the fixed image height, 1rem is 1% of the displayed width, independent of pixel density. */
+:root{font-size:1vw;font-size:calc(2.7px * tan(atan2(100vw, 100vh)))}
+text{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;fill:#f0f5f5}
+.green{fill:#75dabe}.soft{fill:#afbec4}
+
+ .small{display:none}
+ @media(max-aspect-ratio:735/270){.large.name{font-size:8rem;letter-spacing:-.4rem}.desc{font-size:2.24rem;transform:translateX(-30px)}.role{font-size:17px}.large:not(.name){transform:translateX(-27px)}.field{font-size:11px;letter-spacing:.6px}}
+ @media(max-aspect-ratio:550/270){.large{display:none}.small{display:block;font-size:min(12.7rem,45px)}.role{font-size:18px;transform:translateY(12px)}.desc{font-size:min(4.36rem,15px);transform:translate(-227px,39px)}.field,.focusline{display:none}.handle{font-size:12px;letter-spacing:0}.location{font-size:min(3.55rem,11px);letter-spacing:.35px}}
+ @media(max-aspect-ratio:310/270){.small.name{transform:translateY(7px)}.handle{font-size:min(4.12rem,12px)}.location{letter-spacing:0}}
+ @media(prefers-reduced-motion:no-preference){@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes show{from{opacity:.62;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.trace,.focusline{stroke-dasharray:1;animation:trace 1.05s cubic-bezier(.2,.75,.3,1) both}.focusline{animation-delay:.25s}.name{animation:show .72s cubic-bezier(.2,.75,.3,1) both}.field{animation:show .55s cubic-bezier(.2,.75,.3,1) .34s both}.f1{animation-delay:.44s}.f2{animation-delay:.54s}}
+</style>
+<svg width="100em" height="270">
+<g transform="translate(3 18)" stroke="#75dabe" stroke-width="2.2" fill="none" stroke-linejoin="round"><path class="trace" pathLength="1" d="M0 17V1L9 10 18 1V17M18 17L26 1"/><circle cy="17" r="2.2" stroke="none" fill="#75dabe"/><circle cx="26" cy="1" r="2.2" stroke="none" fill="#75dabe"/></g><text x="42" y="31" font-size="14" class="handle" letter-spacing="1">@ManoharVit</text><text x="100%" y="31" font-size="12" class="location soft" text-anchor="end" dx="-2" letter-spacing="2.2">HYDERABAD, INDIA</text><line class="trace" pathLength="1" x1="1" x2="100%" y1="53" y2="53" stroke="#52636b"/><text x="0" y="147" font-size="62" class="name large" letter-spacing="-2.5">Giri Manohar Vemula</text><text x="0" y="114" font-size="42" class="name small" letter-spacing="-1.6">Giri Manohar</text><text x="0" y="161" font-size="42" class="name small" letter-spacing="-1.6">Vemula</text><text x="2" y="188" font-size="20" class="role green" font-weight="600">Python developer</text><text x="229" y="188" font-size="17" class="desc" >Backend systems &amp; data engineering</text><circle cx="211" cy="182" r="2" fill="#afbec4" class="large"/><line class="focusline" pathLength="1" x1="1" x2="100%" y1="233" y2="233" stroke="#52636b"/><text x="2" y="261" font-size="12" class="field soft f0"  letter-spacing="1.8">PAYMENTS</text><text x="50%" y="261" font-size="12" class="field soft f1" text-anchor="middle" letter-spacing="1.8">DOCUMENT SEARCH</text><text x="100%" y="261" font-size="12" class="field soft f2" text-anchor="end" dx="-2" letter-spacing="1.8">MACHINE LEARNING</text>
+</svg>
+</svg>

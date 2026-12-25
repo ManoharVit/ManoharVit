@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="121" viewBox="0 0 240 121" preserveAspectRatio="xMinYMin meet" role="img" aria-labelledby="title">
+<title id="title">DigitLab model size down 71.16%. 44.65 million NYC taxi trips in 2025. 25 questions in the Vellakshya search test.</title>
+<style>
+/* At the fixed image height, 1rem is 1% of the displayed width, independent of pixel density. */
+:root{font-size:1vw;font-size:calc(1.21px * tan(atan2(100vw, 100vh)))}
+text{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;fill:#141a1c}
+.green{fill:#006854}.soft{fill:#485761}
+.m{display:none}
+ @media(max-aspect-ratio:710/121){.d.stat{font-size:32px}.d:not(.stat){font-size:12px}}
+ @media(max-aspect-ratio:570/121){.m{display:block}.d,.bar{display:none}}
+ @media(max-aspect-ratio:280/121){.m:not(.stat){font-size:11.5px}}@media(prefers-reduced-motion:no-preference){@keyframes show{from{opacity:.62;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.stat{animation:show .62s cubic-bezier(.2,.75,.3,1) both}}
+</style>
+<svg width="100em" height="121">
+<text x="0%" y="47" font-size="39" class="green stat d" letter-spacing="-1.5">71.16%</text><text x="0%" y="76" font-size="15" class="d" font-weight="600">smaller model</text><text x="0%" y="100" font-size="13" class="soft d" >DigitLab</text><text x="1" y="27" font-size="19" class="green stat m" >71.16%</text><text x="100%" y="27" font-size="14" class="m" text-anchor="end" dx="-2">smaller model</text><line class="bar" x1="32%" x2="32%" y1="11" y2="108" stroke="#a0b1b7"/><text x="36%" y="47" font-size="39" class="green stat d" letter-spacing="-1.5">44.65M</text><text x="36%" y="76" font-size="15" class="d" font-weight="600">taxi trips</text><text x="36%" y="100" font-size="13" class="soft d" >New York City · 2025</text><text x="1" y="69" font-size="19" class="green stat m" >44.65M</text><text x="100%" y="69" font-size="14" class="m" text-anchor="end" dx="-2">NYC taxi trips</text><line class="bar" x1="68%" x2="68%" y1="11" y2="108" stroke="#a0b1b7"/><text x="72%" y="47" font-size="39" class="green stat d" letter-spacing="-1.5">25</text><text x="72%" y="76" font-size="15" class="d" font-weight="600">test questions</text><text x="72%" y="100" font-size="13" class="soft d" >Vellakshya</text><text x="1" y="111" font-size="19" class="green stat m" >25</text><text x="100%" y="111" font-size="14" class="m" text-anchor="end" dx="-2">PDF test questions</text>
+</svg>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="64" viewBox="0 0 240 64" preserveAspectRatio="xMinYMin meet" role="img" aria-labelledby="title">
+<title id="title">03 Selected projects</title>
+<style>
+/* At the fixed image height, 1rem is 1% of the displayed width, independent of pixel density. */
+:root{font-size:1vw;font-size:calc(0.64px * tan(atan2(100vw, 100vh)))}
+text{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;fill:#f0f5f5}
+.green{fill:#75dabe}.soft{fill:#afbec4}
+@media(max-aspect-ratio:610/64){.number{font-size:36px}.label{font-size:14px;letter-spacing:1.3px;transform:translateX(-16px)}.meta{display:none}}
+  @media(max-aspect-ratio:360/64){.number{font-size:29px}.label{font-size:min(4.25rem,14px);letter-spacing:.18px;transform:translate(-30px,2px)}}@media(prefers-reduced-motion:no-preference){@keyframes show{from{opacity:.62;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.number{animation:show .5s cubic-bezier(.2,.75,.3,1) both}.label{animation:fade .6s ease-out .1s both}@keyframes fade{from{opacity:.65}to{opacity:1}}}
+</style>
+<svg width="100em" height="64">
+<text x="0" y="55" font-size="44" class="green number" letter-spacing="-2">03</text><text x="77" y="45" font-size="15" class="label" font-weight="500" letter-spacing="3.1">SELECTED PROJECTS</text><text x="100%" y="45" font-size="12" class="meta soft" text-anchor="end" dx="-2" letter-spacing="1.2">01 — 06</text>
+</svg>
+</svg>
