@@ -1,10 +1,13 @@
-[![Giri Manohar Vemula](assets/profile-banner.svg)](https://manoharvit.github.io/Manohar.github.io/)
+<p><a href="https://manoharvit.github.io/Manohar.github.io/"><picture>
+  <source media="(max-width: 767px)" srcset="assets/profile-banner-mobile.svg">
+  <img width="100%" src="assets/profile-banner.svg" alt="Giri Manohar Vemula · Python Developer · Backend &amp; Data Engineering · Hyderabad">
+</picture></a></p>
+
+<p align="center"><strong><a href="https://manoharvit.github.io/Manohar.github.io/#resume">Résumé</a>&nbsp; · &nbsp;<a href="https://www.linkedin.com/in/manoharv511/">LinkedIn</a>&nbsp; · &nbsp;<a href="mailto:girimanohar.v@gmail.com">Email</a>&nbsp; · &nbsp;<a href="https://manoharvit.github.io/Manohar.github.io/">Portfolio</a></strong></p>
 
 I build payment fraud screening services at Reached Technologies using FastAPI and PostgreSQL. Previously, I worked as a data science intern at Massachusetts General Hospital.
 
 [AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/3c6fd744-ac68-4e72-a344-b34099f5e78d/public_url)
-
-[Résumé](https://manoharvit.github.io/Manohar.github.io/#resume) · [LinkedIn](https://www.linkedin.com/in/manoharv511/) · [Email](mailto:girimanohar.v@gmail.com) · [Portfolio](https://manoharvit.github.io/Manohar.github.io/)
 
 ## Experience
 
@@ -68,9 +71,9 @@ We built an automated pipeline for data ingestion, feature engineering, model tr
 | Area | Technologies |
 | --- | --- |
 | Backend | Python, FastAPI, PostgreSQL |
-| Data engineering | SQL, dbt, Airflow, DuckDB, Redshift |
-| Machine learning | TensorFlow, XGBoost, scikit-learn |
-| Development | Git, Docker, pytest |
+| Data | SQL, dbt, Airflow, DuckDB, Redshift |
+| ML | TensorFlow, XGBoost, scikit-learn |
+| Dev tools | Git, Docker, pytest |
 
 ## Education
 
